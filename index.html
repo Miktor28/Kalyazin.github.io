@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#A9C0D7">
+  <meta name="description" content="Калязин — город на Волге. Откройте его историю, архитектуру и туристические маршруты.">
+  <title>Калязин — город на Волге</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=universal-detail-21">
+  <script src="script.js?v=current-cart-22" defer></script>
+  <script src="shop-carousel.js?v=universal-detail-21" defer></script>
+</head>
+
+<body>
+  <header class="header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Калязин — главная">
+        <img src="images/logo.svg" alt="Калязин" class="brand-logo">
+      </a>
+
+      <nav class="nav" id="navigation" aria-label="Главное меню">
+        <a href="#about">О городе</a>
+        <a href="#places">Достопримечательности</a>
+        <a href="#shop">Магазин</a>
+        <button class="contacts-toggle" type="button" popovertarget="contacts" aria-controls="contacts" aria-expanded="false">Контакты</button>
+      </nav>
+
+      <button class="menu-toggle" type="button"
+        aria-label="Открыть меню"
+        aria-controls="navigation"
+        aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Первый экран -->
+    <div class="story-scroll">
+      <div class="story-stage">
+    <section class="screen hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow hero-location">Тверская область · На берегу Волги</span>
+          <h1 id="hero-title"><span class="hero-city">Калязин.</span>Здесь Волга<br>хранит <em>истории.</em></h1>
+          <p>Колокольня посреди воды, тихие улицы и горизонт без спешки. Приезжайте за впечатлениями, которые остаются с вами.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#places">Открыть город</a>
+          </div>
+          <div class="hero-note"><span aria-hidden="true"></span><p>Побыть у воды.<br>Почувствовать город.</p></div>
+        </div>
+
+        <div class="hero-art">
+          <img class="hero-illustration" src="images/111.svg" width="535.48" height="660.58" alt="Иллюстрация колокольни Калязина" fetchpriority="high">
+          <figure class="hero-photo">
+            <img src="images/tower.jpg" width="200" height="140" alt="Колокольня Никольского собора на Волге">
+            <figcaption>Место встречи — у Волги</figcaption>
+          </figure>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- второй экран -->
+    <section class="screen section about" id="about">
+      <div class="container about-grid">
+        <figure class="about-photo">
+          <img src="images/tower.jpg" width="900" height="1000" alt="Колокольня Никольского собора среди водных просторов Волги">
+          <figcaption>Калязин. История продолжается над водой.</figcaption>
+        </figure>
+        <div class="about-content">
+          <span class="eyebrow">Наедине с Волгой</span>
+          <h2>История,<br>отражённая в воде.</h2>
+          <p class="lead">Калязин — небольшой исторический город на Волге, известный своей затопленной колокольней Никольского собора.</p>
+          <p>Здесь соседствуют старинная архитектура, тихие улицы и широкие водные просторы. Город приглашает замедлиться, прогуляться по набережной и увидеть один из самых узнаваемых пейзажей Верхней Волги.</p>
+          <a class="text-link" href="#places">Что посмотреть ↗</a>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Третий экран -->
+    <section class="screen section places" id="places" aria-labelledby="places-title">
+      <div class="container">
+        <div class="screen-heading section-heading reveal">
+          <div>
+            <span class="eyebrow">Открывайте Калязин</span>
+            <h2 id="places-title">Один город.<br><em>Разные впечатления.</em></h2>
+          </div>
+          <p>От отражений на Волге до взгляда в космос. Выберите, с чего начнётся ваше знакомство.</p>
+        </div>
+        <div class="places-gallery">
+          <article class="destination destination-main reveal">
+            <button class="destination-open" type="button" aria-label="Открыть фотографию колокольни" aria-haspopup="dialog"><span aria-hidden="true">+</span></button>
+            <img src="images/tower.jpg" alt="Колокольня Никольского собора на острове посреди Волги" loading="lazy" width="900" height="1000">
+            <div class="destination-content">
+              <span class="destination-category">Символ города</span>
+              <h3>Колокольня<br>на воде</h3>
+              <p>Узнаваемый силуэт над Волгой. Место, с которого хочется начать знакомство с Калязином.</p>
+            </div>
+          </article>
+          <article class="destination destination-city reveal">
+            <button class="destination-open" type="button" aria-label="Открыть фотографию исторического города" aria-haspopup="dialog"><span aria-hidden="true">+</span></button>
+            <img src="images/city.png" alt="Архитектура исторического Калязина" loading="lazy" width="900" height="600">
+            <div class="destination-content">
+              <span class="destination-category">В своём ритме</span>
+              <h3>По тихим улицам</h3>
+              <p>Старинная архитектура, детали фасадов и неспешная прогулка по городу.</p>
+            </div>
+          </article>
+          <article class="destination destination-space reveal">
+            <button class="destination-open" type="button" aria-label="Открыть фотографию радиотелескопа" aria-haspopup="dialog"><span aria-hidden="true">+</span></button>
+            <img src="images/rt64.png" alt="Большая антенна радиотелескопа РТ-64 в Калязине" loading="lazy" width="900" height="600">
+            <div class="destination-content">
+              <span class="destination-category">Взгляд за горизонт</span>
+              <h3>Ближе к космосу</h3>
+              <p>Радиотелескоп РТ-64 — другая, неожиданная сторона Калязина.</p>
+            </div>
+          </article>
+        </div>
+        <div class="places-bottom reveal">
+          <p>Сохраните впечатления в маленьких вещах.</p>
+          <a class="text-link" href="#shop">Выбрать сувенир</a>
+        </div>
+      </div>
+    </section>
+
+<!-- Четвертый экран -->
+    <section class="screen section shop" id="shop" aria-labelledby="shop-title">
+      <div class="container">
+        <div class="screen-heading shop-heading reveal">
+          <div><span class="eyebrow">На память о Калязине</span><h2 id="shop-title">Город остаётся<br><em>с вами.</em></h2></div>
+          <div class="shop-intro"><p>Любимые силуэты, волны и немного Волги — в вещах, которые можно забрать с собой.</p><button class="shop-cart-button" type="button" aria-haspopup="dialog">Корзина <span class="shop-cart-count">0</span></button></div>
+        </div>
+        <div class="shop-toolbar">
+        <div class="shop-filters" role="group" aria-label="Категории товаров">
+          <button type="button" data-shop-filter="all" class="is-active" aria-pressed="true">Всё</button>
+          <button type="button" data-shop-filter="bags" aria-pressed="false">Шопперы</button>
+          <button type="button" data-shop-filter="souvenirs" aria-pressed="false">Сувениры</button>
+          <button type="button" data-shop-filter="art" aria-pressed="false">Марки</button>
+        </div>
+        <div class="shop-carousel-controls" role="group" aria-label="Перелистывание товаров">
+          <span class="shop-page-status" aria-live="polite"></span>
+          <button class="shop-prev" type="button" aria-label="Предыдущие товары" aria-controls="shop-products" disabled><span aria-hidden="true">←</span></button>
+          <button class="shop-next" type="button" aria-label="Следующие товары" aria-controls="shop-products"><span aria-hidden="true">→</span></button>
+        </div>
+        </div>
+        <div class="shop-grid" id="shop-products" role="region" aria-label="Товары магазина" tabindex="0">
+        </div>
+        <template id="shop-card-template">
+          <article class="shop-card">
+            <button type="button" class="shop-product-open" aria-haspopup="dialog">
+              <img width="700" height="1400" alt="" loading="lazy">
+            </button>
+            <div class="shop-card-info">
+              <span class="shop-category"></span>
+              <h3></h3>
+              <div class="shop-card-bottom">
+                <span class="shop-price"></span>
+                <button class="shop-quick-add" type="button" aria-label="Добавить в корзину">+</button>
+              </div>
+            </div>
+          </article>
+        </template>
+        <p class="shop-status" role="status" aria-live="polite"></p>
+        <div class="shop-signoff"><span>Калязин. Память над водой.</span><a class="text-link" href="#top">К началу страницы</a></div>
+      </div>
+    </section>
+
+      </div>
+    </div>
+  </main>
+
+  <dialog class="modal detail-viewer" id="detail-viewer" aria-labelledby="detail-title" aria-describedby="detail-description">
+    <button class="modal-close" type="button" data-close aria-label="Закрыть окно" autofocus>×</button>
+    <div class="modal-layout">
+      <div class="detail-image"><img alt=""></div>
+      <div class="modal-copy detail-copy">
+        <span class="eyebrow detail-category" data-product-label="Коллекция Калязина"></span>
+        <h2 id="detail-title"></h2>
+        <p class="detail-description" id="detail-description"></p>
+        <div class="detail-product-controls" hidden>
+          <p class="shop-product-price">500 ₽</p>
+          <label class="shop-variant-label" for="shop-variant">Вариант</label>
+          <select id="shop-variant"></select>
+          <button class="button button-dark shop-product-add" type="button">Добавить в корзину</button>
+          <p class="shop-product-status" role="status" aria-live="polite"></p>
+        </div>
+        <button class="detail-back text-link" type="button" data-close hidden>Вернуться к местам</button>
+      </div>
+    </div>
+  </dialog>
+
+
+  <dialog class="modal shop-cart-dialog" aria-labelledby="shop-cart-title">
+    <button class="modal-close" type="button" data-close aria-label="Закрыть корзину" autofocus>×</button>
+    <span class="eyebrow">Частичка города с собой</span><h2 id="shop-cart-title">Ваша корзина</h2><div class="shop-cart-items"></div><div class="shop-cart-total"><span>Итого</span><strong>0 ₽</strong></div><button class="button button-dark shop-cart-continue" type="button" data-close>Продолжить выбор</button>
+  </dialog>
+
+  <footer class="footer contacts-panel" id="contacts" popover="auto" aria-label="Контакты и информация о городе">
+    <button class="contacts-close" type="button" popovertarget="contacts" popovertargetaction="hide" aria-label="Закрыть контакты">×</button>
+    <div class="footer-row">
+      <div class="footer-col">
+        <h4>Контакты</h4>
+        <p class="adress">г. Москва, пр. Вернадского, д. 78</p>
+        <p class="phone-number">+ 7 (777) 777-77-77</p>
+        <p class="mail">123@mail.ru</p>
+      </div>
+      <div class="footer-col">
+        <h4>О сайте</h4>
+        <p class="example_1">Сайт города Калязин.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Быстрые ссылки</h4>
+        <ul>
+          <li><a href="#about" class="scroll-link">О городе</a></li>
+          <li><a href="#places" class="scroll-link">Достопримечательности</a></li>
+          <li><a href="#shop" class="scroll-link">Магазин сувениров</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Соцсети</h4>
+        <p>Подпишитесь на рассылку, чтобы не пропустить ничего интересного</p>
+        <div class="social-links">
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+          <a href="#" aria-label="ВКонтакте"><i class="fab fa-vk" aria-hidden="true"></i></a>
+        </div>
+        <div class="subscribe">
+          <input type="email" placeholder="Ваш E-mail" aria-label="Ваш E-mail" autocomplete="email">
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
